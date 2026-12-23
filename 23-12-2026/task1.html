@@ -1,0 +1,241 @@
+<!-- task question -->
+
+<!-- 1. Personal Information
+- Full Name
+- Email Address
+- Password
+- Confirm Password
+- Mobile Number
+- Date of Birth
+- Gender (Radio Button)
+- Profile Photo Upload
+- Age (Number)
+2. Address Details
+- House Number
+- Street Address
+- City
+- State (Select Dropdown)
+- Country (Select Dropdown)
+- Pin Code
+- Permanent Address (Checkbox: Same as Current Address)
+3. Job Information
+- Job Position (Select Dropdown)
+- Frontend Developer
+- Backend Developer
+- Full Stack Developer
+- Python Developer
+- UI/UX Designer
+- Experience (Radio Button)
+- Fresher
+- 1–2 Years
+- 3–5 Years
+- 5+ Years
+- Skills (Checkbox)
+- HTML
+- CSS
+- JavaScript
+- React.js
+- Python
+- Next.js
+- Expected Salary (Range)
+- Available Joining Date
+- Preferred Interview Time
+4. Additional Information
+- LinkedIn Profile URL
+- GitHub Profile URL
+- Resume Upload
+- Portfolio URL
+- Favorite Color
+- Search Your Preferred Technology
+- Write About Yourself (Textarea)
+5. Form Controls
+- Submit Button
+- Reset Button
+- Hidden Input (Employee ID)
+-button -->
+
+
+
+
+
+<!-- task answer -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form>
+        <header>
+            <center>
+                <h1>html form</h1>
+            </center>
+        </header>
+        <hr>
+        <h2>Personal Information</h2>
+        <hr>
+        <label for="first name">First name:</label>
+        <input type="text" name="first name" id="first name" placeholder="enter your first name" required>
+        <br><br>
+        <label for="last name">Last name:</label>
+        <input type="text" name="last name" id="last name" placeholder="enter your last name" required>
+        <br><br>
+        <label for="Email">Email:</label>
+        <input type="email" name="Email" id="Email" placeholder="enter your email" required>
+        <br><br>
+        <label for="Password">Password:</label>
+        <input type="password" name="Password" id="Password" placeholder="enter your password" required>
+        <br><br>
+        <label for="Confirm Password">Confirm Password:</label>
+        <input type="password" name="password" id="password" placeholder="enter your Confirm password " required>
+        <br><br>
+        <label for="Number">Number:</label>
+        <input type="number" name="Number" id="Number" placeholder="enter your number" required>
+        <br><br>
+        <label for="DOB">DOB:</label>
+        <input type="date" name="DOB" id="DOB" placeholder="enter your date of Birth" required>
+        <br><br>
+        <label for="Gender">Gender:</label>
+        <input type="radio" name="Gender" id="male" value="male">
+        <label for="Gender">male</label>
+        <input type="radio" name="Gender" id="female" value="female">
+        <label for="Gender">female</label>
+        <input type="radio" name="Gender" id="other" value="other">
+        <label for="Gender">other</label>
+        <br><br>
+        <label for="Profile">Profile:</label>
+        <input type="file" name="Profile" id="Profile" placeholder="Upload Profile">
+        <br><br>
+        <label for="Age">Age:</label>
+        <input type="number" name="Age" id="Age" placeholder="enter your age" required>
+        <br><br>
+        <hr>
+
+
+        <label for="Address">
+            <h2>Address Details:</h2>
+        </label>
+        <hr>
+        <label for="House Number">House Number:</label>
+        <input type="number" name="House Number" id="House Number" placeholder="enter your House Number" required>
+        <br><br>
+        <label for="Street Number">Street Number:</label>
+        <input type="number" name="Street Number" id="Street Number" placeholder="enter your Street Number" required>
+        <br><br>
+        <label for="City">City:</label>
+        <input type="text" name="City" id="City" placeholder="enter your City" required>
+        <br><br>
+        <label> Select State:</label>
+        <select name="State">
+            <option value="Rajsthan">Rajsthan</option>
+            <option value="U.P">U.P</option>
+            <option value="M.P">M.P</option>
+            <option value="Gujrat">Gujrat</option>
+        </select>
+        <br><br>
+        <label>Select Country:</label>
+        <select name="Country">
+            <option value="india">india</option>
+            <option value="pakisthan">pakisthan</option>
+            <option value="china">china</option>
+            <option value="saudi arab">saudi arab</option>
+        </select>
+        <br><br>
+        <label for="pincode">pincode</label>
+        <input type="number" name="pincode" id="pincode" placeholder="enter your pincode" required>
+        <br><br>
+        <label for="Permanent Address">Permanent Address:</label>
+        <input type="checkbox" name="Permanent Address" id="Permanent Address">
+        Permanent Address same as current address
+        <br><br>
+        <hr>
+        <h2>Job Information</h2>
+        <hr>
+        <label>Job Position:</label>
+        <select name="Job Position">
+            <option value="Frontend Developer">Frontend Developer</option>
+            <option value="Backend Developer">Backend Developer</option>
+            <option value="Full Stack Developer">Full Stack Developer</option>
+            <option value="Python Developer">Python Developer</option>
+            <option value="UI/UX Designer">UI/UX Designer</option>
+        </select>
+        <br><br>
+        <label for="Experience">Experience:</label>
+        <input type="radio" name="Experience" id="Fresher" value="Fresher">
+        <label for="Experience">Fresher</label>
+        <input type="radio" name="Experience" id="1-2 Years" value="1-2 Years">
+        <label for="Experience">1-2 Years</label>
+        <input type="radio" name="Experience" id="3-5 Years" value="3-5 Years">
+        <label for="Experience">3-5 Years</label>
+        <input type="radio" name="Experience" id="5+ Years" value="5+ Years">
+        <label for="Experience">5+ Yearsr</label>
+        <br><br>
+        <label for="Skills">Skills:</label>
+        <input type="checkbox" name="html" id="html">
+        <label for="Skills">html</label>
+        <input type="checkbox" name="Python" id="Python">
+        <label for="Skills">Python</label>
+        <input type="checkbox" name="CSS" id="CSS">
+        <label for="Skills">CSS</label>
+        <input type="checkbox" name="JavaScript" id="JavaScript">
+        <label for="Skills">JavaScript</label>
+        <input type="checkbox" name="React.js" id="React.js">
+        <label for="Skills">React.js</label>
+        <input type="checkbox" name="Next.js" id="Next.js">
+        <label for="Skills">Next.js</label>
+        <br><br>
+        <label for="Expected Salary">Expected Salary:</label>
+        <input type="range" name="Expected Salary" id="Expected Salary">
+        <br><br>
+        <label>Available Joining date:</label>
+        <input type="date" name="Available Joining date:" id="Available Joining date:" required>
+        <br><br>
+        <label for="Preferred Interview Time">Preferred Interview Time:</label>
+        <input type="time" name="Preferred Interview Time" id="Preferred Interview Time">
+        <br><br>
+        <hr>
+        <h2>Additional Information</h2>
+        <hr>
+        <label for="LinkedIn Profile URL">LinkedIn Profile URL:</label>
+        <input type="url" name="LinkedIn Profile URL" id="LinkedIn Profile URL"
+            placeholder="enter your LinkedIn Profile URL">
+        <br><br>
+        <label for="GitHub Profile URL">GitHub Profile URL:</label>
+        <input type="url" name="GitHub Profile URL" id="GitHub Profile URL" placeholder="enter your GitHub Profile URL">
+        <br><br>
+        <label for="Resume Upload">Resume Upload:</label>
+        <input type="file" name="Resume Upload" id="Resume Upload">
+        <br><br>
+        <label for="Portfolio URL">Portfolio URL:</label>
+        <input type="url" name="Portfolio URL" id="Portfolio URL" placeholder="enter your Portfolio URL">
+        <br><br>
+        <label for="Favorite Color">Favorite Color:</label>
+        <input type="color" name="Favorite Color" id="Favorite Color">
+        <br><br>
+        <label for="Search Your Preferred Technology">Search Your Preferred Technology:</label>
+        <input type="search" name="Search Your Preferred Technology" id="Search Your Preferred Technology"
+            placeholder="Search Your Preferred Technology">
+        <br><br>
+        <label for="Write About Yourself (Textarea)">Write About Yourself (Textarea):</label>
+        <input type="text" name="Write About Yourself (Textarea)" id="Write About Yourself (Textarea)"
+            placeholder="Write About Yourself (Textarea)">
+        <br><br>
+        <hr>
+        <button type="submit">Submit Button</button>
+        <button type="reset">Reset Button</button>
+        <br><br>
+        <label for="Hidden Input (Employee ID)">Hidden Input (Employee ID):</label>
+        <input type="hidden" name="Hidden Input (Employee ID)" id="Hidden Input (Employee ID)"
+            placeholder="Hidden Input (Employee ID)">
+        <br><br>
+        <button type="Button">button</button>
+    </form>
+</body>
+
+</html>
